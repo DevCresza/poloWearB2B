@@ -81,7 +81,7 @@ O preço vem sempre do banco, nunca do navegador. Um clique duplo devolve o mesm
 
 | Proteção | Situação |
 |---|---|
-| Política de conteúdo (CSP) | Configurada no vercel.json, com coleta das violações pela função csp-report |
+| Política de conteúdo (CSP) | Obrigatória desde 30/11/2026 (antes só relatava): o navegador bloqueia o que estiver fora da política, configurada no vercel.json. As violações continuam sendo coletadas pela função csp-report |
 | Bloqueio de exibição em moldura (X-Frame-Options) | Ligado |
 | Links do banco abertos com segurança | Só https ou caminho interno |
 | HTML de materiais | Sanitizado antes de exibir |
