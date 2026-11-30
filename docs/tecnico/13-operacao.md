@@ -67,7 +67,7 @@ Quando o front e o banco mudam juntos, a ordem importa:
 | Tarefas agendadas | `cron.job_run_details` | Falhas do cron |
 | Fila do pg_net | `net._http_response` | Falhas da chamada aos e-mails |
 | E-mails enviados | Tela Histórico de E-mails e `pedido_notifications_sent` | Se o e-mail saiu |
-| Violações de CSP | Tabela `csp_reports` | O que a CSP bloquearia |
+| Violações de CSP | Tabela `csp_reports` | O que a CSP bloqueou |
 | Auditoria do pedido | `pedido_historico` e detalhe do pedido | Quem mudou o quê |
 
 ### Lembretes agendados
