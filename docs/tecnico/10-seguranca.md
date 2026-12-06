@@ -30,6 +30,7 @@ As regras chamam essas funções uma vez por consulta, não uma vez por linha.
 | lojas | O dono, admin, vendedor e o fornecedor dos seus pedidos | O dono (com travas) e admin |
 | movimentacoes_estoque | Admin, cadastro e fornecedor (só os da marca) | Os mesmos |
 | pedido_historico | Quem vê o pedido | Ninguém: só o gatilho grava |
+| notificacoes (sino) | O próprio usuário | Criar: para si mesmo, ou a equipe para qualquer usuário; marcar como lido e apagar: o próprio |
 | contacts (CRM) | Admin | Admin |
 | backups e interno | Ninguém pela API | Ninguém pela API |
 
